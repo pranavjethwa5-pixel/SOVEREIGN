@@ -1,0 +1,19 @@
+{
+  "records": 95769,
+  "providers": {
+    "CCC": 8,
+    "YouTube": 60114,
+    "Independent": 1,
+    "Vimeo": 55,
+    "FOSDEM": 2083,
+    "PeerTube": 208,
+    "Internet Archive": 721,
+    "TIB": 32579
+  },
+  "excluded_private_search": 346,
+  "source_count": 96115,
+  "sha256_uncompressed": "715b66aec2baedfa58e0f5d014e3f908fb0f78fb9d8fa32ca6d29f2bbf8c475e",
+  "courses": 921,
+  "course_lessons": 36783,
+  "snapshot": "Public link index; no videos or descriptions bundled."
+}
