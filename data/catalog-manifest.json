@@ -12,8 +12,26 @@
   },
   "excluded_private_search": 346,
   "source_count": 96115,
-  "sha256_uncompressed": "715b66aec2baedfa58e0f5d014e3f908fb0f78fb9d8fa32ca6d29f2bbf8c475e",
+  "sha256_uncompressed": "a727066187ad0c3b44028be81e8f8ea6f3444f5b87f9f7348eb5a18e3d8790b5",
   "courses": 921,
   "course_lessons": 36783,
-  "snapshot": "Public link index; no videos or descriptions bundled."
+  "snapshot": "Public link index; no videos or descriptions bundled.",
+  "duration_records": 95052,
+  "duration_by_provider": {
+    "YouTube": 59692,
+    "Independent": 1,
+    "Vimeo": 55,
+    "PeerTube": 208,
+    "FOSDEM": 2075,
+    "Internet Archive": 442,
+    "TIB": 32579
+  },
+  "thumbnail_reference_records": 93623,
+  "thumbnail_references_by_provider": {
+    "YouTube": 60114,
+    "CCC": 1,
+    "PeerTube": 208,
+    "Internet Archive": 721,
+    "TIB": 32579
+  }
 }

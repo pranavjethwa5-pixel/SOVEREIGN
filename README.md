@@ -48,7 +48,7 @@ See [security.py](security.py). Encryption does not protect against a compromise
 
 Windows x64. Internet access is required for initial setup.
 
-1. Download and extract the [v0.4.21 expanded source](https://github.com/pranavjethwa5-pixel/SOVEREIGN/tree/v0.4.21-expanded), or clone this repository.
+1. Download and extract the [current source](https://github.com/pranavjethwa5-pixel/SOVEREIGN/tree/main), or clone this repository.
 2. Run Setup.cmd. If needed it uses Windows Package Manager to install Python 3.12 x64, FFmpeg/FFprobe and Deno. It then installs the pinned Python packages, fetches yt-dlp and mpv with SHA-256 checks, restores the SQLite catalog and creates a desktop shortcut.
 3. If Windows Package Manager is unavailable, install those three prerequisites from their upstream distributors and rerun Setup.cmd.
 4. Open SOVEREIGN from the desktop or run Launch.cmd.
@@ -70,7 +70,7 @@ This is an online setup distribution, not a standalone offline installer. Upstre
 | CCC | 8 |
 | Independent | 1 |
 
-The database stores public links, titles, local classifications and course relationships, not videos. 346 private search records from the development installation are omitted. Descriptions and cached images are not shipped. Provider terms apply; redistribution permission for bulk platform metadata has not been independently established. See [DATA.md](DATA.md).
+The database stores public links, titles, local classifications and course relationships, not videos. 346 private search records from the development installation are omitted. Duration metadata is retained for all records that had it in the development catalog (95,052 records). 93,623 provider thumbnail references are included. Preview fetching is enabled by default; visible cards load and cache images locally. The existing 2.49 GB third-party image cache is not bundled. Descriptions are not shipped. Provider terms apply; redistribution permission for bulk platform metadata has not been independently established. See [DATA.md](DATA.md).
 
 ## Development
 

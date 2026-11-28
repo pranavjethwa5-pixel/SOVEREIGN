@@ -225,7 +225,7 @@ class Card(Armor):
 class Main(QMainWindow):
     def __init__(self,root=ROOT):
         super().__init__();QApplication.instance().installEventFilter(self);self.base=Path(root);self.task=None;self.job=None;self.tmp=None;self.log=None;self.selected=None;self.topic="ALL";self.mode="VIDEO";self.cards=[];self.rows=[];self._page_items=[];self._page_signature=None;self.cols=0;self.page_size=24;self.visible_count=0;self.live=False;self.cycle=0;self.related=None;self.new_ids=set();self.sweep_start=0;self.animation_enabled=True
-        self.previews=False;self.preview_job=None;self.preview_tmp=None;self.preview_log=None;self.preview_failed=set();self.preview_closing=False
+        self.previews=True;self.preview_job=None;self.preview_tmp=None;self.preview_log=None;self.preview_failed=set();self.preview_closing=False
         security.self_test();d=self.base/"local-data";d.mkdir(exist_ok=True)
         self.lock=open(d/"instance.lock","a+b");self.lock.seek(0)
         try:msvcrt.locking(self.lock.fileno(),msvcrt.LK_NBLCK,1)
@@ -265,7 +265,7 @@ class Main(QMainWindow):
         topic_scroll.setWidget(topic_widget);s.addWidget(topic_scroll,1)
         for d in ("ALL",)+tax.DOMAINS:
             b=button("All topics" if d=="ALL" else d,lambda _,d=d:self.set_topic(d),check=True);b.setChecked(d=="ALL");b.setProperty("topicButton",True);b.setSizePolicy(QSizePolicy.Policy.Ignored,QSizePolicy.Policy.Fixed);b.setAccessibleName(b.text());b.setStyleSheet("text-align:left;padding:8px 6px;font-size:12px;");topic_layout.addWidget(b);self.topics[d]=b
-        topic_layout.addStretch();self.preview_btn=button("Previews: OFF",self.toggle_previews,check=True);s.addWidget(self.preview_btn);s.addWidget(button("Motion: ON",self.toggle_motion));self.sfx_btn=button("SFX: ON",self.toggle_sfx,check=True);self.sfx_btn.setChecked(True);s.addWidget(self.sfx_btn)
+        topic_layout.addStretch();self.preview_btn=button("Previews: ON",self.toggle_previews,check=True);self.preview_btn.setChecked(True);s.addWidget(self.preview_btn);s.addWidget(button("Motion: ON",self.toggle_motion));self.sfx_btn=button("SFX: ON",self.toggle_sfx,check=True);self.sfx_btn.setChecked(True);s.addWidget(self.sfx_btn)
         self.music=background_music.Music(self)
         self.music_btn=button("Music: ON",self.toggle_music,check=True);s.addWidget(self.music_btn)
         self.music_volume=QSlider(Qt.Orientation.Horizontal);self.music_volume.setRange(0,100);self.music_volume.setFixedHeight(20);self.music_volume.setValue(self.music.volume);self.music_volume.setAccessibleName("Background music volume");self.music_volume.valueChanged.connect(self.music.set_volume);s.addWidget(self.music_volume)
